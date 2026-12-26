@@ -1,0 +1,10 @@
+INVITACIÓN FAMILIAR – MAMÁ FORTA
+
+Para abrir la invitación, extrae la carpeta completa y abre index.html.
+No separes index.html de la carpeta assets.
+
+La canción “Abierto mi corazón” fue extraída del video MP4 que compartiste y guardada como:
+assets/musica.mp3
+
+Pulsa “Reproducir música” dentro de la invitación. Los navegadores requieren una acción
+ del visitante para iniciar el audio; por eso la canción no empieza automáticamente.
